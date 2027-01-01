@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.bubbles.json
+*_id.png
+*_id.jpg
+*_id.jpeg
+*_id.webp
+*_debug.png
+.cache/
+.DS_Store
